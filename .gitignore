@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+
+# Log files
+*.log
+
+# Generated model files - uncomment if you don't want to upload them
+# models/
+
+# Generated results - uncomment if you don't want to upload them
+# results/
